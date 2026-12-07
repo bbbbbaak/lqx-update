@@ -1,0 +1,19 @@
+{
+  "notices": [
+    {
+      "title": "更新公告",
+      "content": "欢迎使用洛琪希启动器！\n本版本支持云端卡密与公告更新。",
+      "time": "2026-12-07"
+    }
+  ],
+  "version": {
+    "version_code": 2,
+    "version_name": "1.1",
+    "update_log": "1. 新增云端卡密\n2. 新增公告推送\n3. 修复已知问题",
+    "download_url": "https://bbbbbaak.github.io/lqx-update/app.apk",
+    "force_update": 0
+  },
+  "licenses": [
+    "yueyepojienb666"
+  ]
+}
